@@ -1,0 +1,2 @@
+# script-wais
+gg script
